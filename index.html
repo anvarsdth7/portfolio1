@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anvar - UI/UX Designer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for simple generic icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="ph ph-infinity"></i> anvar_sdth
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="portfolio.html">PORTFOLIO</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline">HIRE ME</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hy, I'm Anvar<br>Graphic And<br>UI/UX Designer<br>Based In Kerala</h1>
+            <p>Bridging The Gap Between Visual Storytelling And Functional Design.</p>
+            <div class="hero-actions">
+                <a href="contact.html" class="btn btn-primary">Let's Talk</a>
+                <a href="portfolio.html" class="btn btn-secondary">My Works</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <!-- Using actual profile picture -->
+                <img src="anvar.png" alt="Anvar Profile">
+                <div class="cv-badge">Download CV</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Section -->
+    <div class="marquee-wrapper">
+        <div class="marquee">
+            <span><i class="ph ph-infinity"></i> UI/UX Designer</span>
+            <span><i class="ph ph-infinity"></i> App Designer</span>
+            <span><i class="ph ph-infinity"></i> Web Designer</span>
+            <span><i class="ph ph-infinity"></i> Graphic Designer</span>
+            <!-- Duplicate for infinite effect -->
+            <span><i class="ph ph-infinity"></i> UI/UX Designer</span>
+            <span><i class="ph ph-infinity"></i> App Designer</span>
+            <span><i class="ph ph-infinity"></i> Web Designer</span>
+            <span><i class="ph ph-infinity"></i> Graphic Designer</span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-image">
+            <div class="circle-image">
+                <img src="anvar.png" alt="About Anvar">
+            </div>
+        </div>
+        <div class="about-content">
+            <h4 class="section-subtitle">ABOUT ME</h4>
+            <h2>I'm a Passionate<br>Graphic & UI/UX Designer<br>Based In Kerala</h2>
+            <p>Bringing Brands To Life Through Strategic UI/UX And High-Impact Graphic Design. Passionate About Minimalism, Usability, And Pixels That Matter.</p>
+            <p>I'm Always Looking For New Challenges That Push The Boundaries Of What's Possible In A Browser Or An App.</p>
+            <a href="#" class="btn btn-primary small">Download CV</a>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience">
+        <div class="exp-cards">
+            <div class="exp-card">
+                <span class="role">DESIGN LEAD</span>
+                <h3>FOSS CLUB</h3>
+                <p>College of engineering vadakara</p>
+            </div>
+            <div class="exp-card">
+                <span class="role">Graphic Designer</span>
+                <h3>TikerHub</h3>
+                <p>College of engineering vadakara</p>
+            </div>
+            <div class="exp-card">
+                <span class="role">Working On</span>
+                <h3>PMKSY Project</h3>
+                <p>For Kunnummal Block panchayath</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h4 class="section-subtitle center">SERVICES</h4>
+        <h2 class="center">My Specialities</h2>
+        
+        <div class="services-grid">
+            <a href="uiux.html" class="service-card" style="display: block; color: inherit; text-decoration: none;">
+                <i class="ph ph-stack"></i>
+                <h3>UI/UX DESIGN</h3>
+                <p>Creating Seamless Digital Experiences By Blending User-Centered Research With Intuitive, Pixel-Perfect Design.</p>
+            </a>
+            <a href="portfolio.html" class="service-card" style="display: block; color: inherit; text-decoration: none;">
+                <i class="ph ph-bezier-curve"></i>
+                <h3>Graphic Designing</h3>
+                <p>Strategic Branding, Bold Visuals, Creative Graphic Solutions.</p>
+            </a>
+            <div class="service-card">
+                <i class="ph ph-desktop"></i>
+                <h3>Website Design</h3>
+                <p>Modern Web Design, Intuitive Navigation, Responsive Across All Devices.</p>
+            </div>
+            <div class="service-card">
+                <i class="ph ph-code"></i>
+                <h3>Web Development</h3>
+                <p>Clean Code, Responsive Layouts, High-Performance Web Development.</p>
+            </div>
+            <div class="service-card">
+                <i class="ph ph-device-mobile"></i>
+                <h3>Mobile App Design</h3>
+                <p>Functional Mobile Design, Beautiful Interfaces, Effortless User Experiences.</p>
+            </div>
+            <div class="service-card">
+                <i class="ph ph-lightbulb"></i>
+                <h3>Idea Making</h3>
+                <p>Creative Strategy, Conceptual Thinking, Purposeful Innovation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="text-align: center; padding: 2rem; border-top: 1px solid rgba(255,255,255,0.1); color: var(--text-secondary); font-size: 0.875rem;">
+        <p>&copy; 2026 Anvar Sadath. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
